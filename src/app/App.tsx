@@ -1,8 +1,8 @@
 import '@mantine/core/styles.css';
 
 import { MantineProvider } from '@mantine/core';
-import { Router } from './navigation/Router';
-import { theme } from './theme/theme';
+import { Router } from '../navigation/Router';
+import { theme } from '../theme/theme';
 
 export default function App() {
   return (
